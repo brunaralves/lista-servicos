@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de Serviços Freelancer · Freelancer Global · Bruna Alves</title>
+<meta name="description" content="Mais de 175 serviços que freelancers oferecem hoje, organizados por nicho de habilidade.">
+<meta property="og:title" content="Lista de Serviços Freelancer · Bruna Alves">
+<meta property="og:description" content="Mais de 175 serviços que freelancers oferecem hoje.">
+<meta property="og:image" content="https://guia-freelancer.vercel.app/capa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Great+Vibes&family=Lexend:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#29207b;--navy2:#1f1862;--pink:#f27ce0;--pink2:#ffb3f2;--white:#fff;--soft:rgba(255,255,255,.72)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Lexend,system-ui,sans-serif;font-weight:300;background:var(--navy);color:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.ornament{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.ornament .bar{width:180px;height:22px;border-radius:12px;background:var(--pink);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.ornament svg{width:44px;height:44px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1}
+.script{font-family:"Great Vibes",cursive;color:var(--pink);font-weight:400}
+/* HERO */
+.hero{position:relative;overflow:hidden;min-height:100vh;display:flex;align-items:center}
+.hero::after{content:"";position:absolute;right:-22vw;bottom:-45vh;width:72vw;height:72vw;max-width:1000px;max-height:1000px;border-radius:50%;background:var(--pink);z-index:0}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;width:100%;padding-top:60px;padding-bottom:60px}
+.hero .kicker{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(242,124,224,.18);color:var(--pink2);font-weight:600;font-size:14px;margin-bottom:18px}
+.hero h1{font-size:clamp(60px,9.5vw,108px);color:var(--pink)}
+.hero h1 .script{display:block;color:#fff;font-size:clamp(66px,10.5vw,124px);line-height:1.05;margin-top:-4px}
+.hero p.lead{font-size:clamp(17px,2vw,21px);margin-top:18px;color:var(--soft)}
+.hero .photo{justify-self:center;width:min(380px,100%);aspect-ratio:2/3;border-radius:200px 200px 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.hero .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:30px;padding:15px 28px;border-radius:999px;background:var(--pink);color:var(--navy2);font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.tag{position:absolute;bottom:22px;right:24px;z-index:2;letter-spacing:.25em;font-family:Georgia,serif;font-size:13px;color:var(--navy2)}
+section{padding:80px 0}
+.intro h2{font-size:clamp(44px,6vw,64px)}
+.intro .rule{width:300px;height:3px;background:var(--pink);margin:14px 0 30px;border-radius:2px}
+.intro p{font-size:clamp(17px,2vw,20px);max-width:720px;margin-bottom:20px;color:rgba(255,255,255,.9)}
+.intro strong{color:var(--pink2);font-weight:600}
+/* TOOLBAR */
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(31,24,98,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1)}
+.toolbar .wrap{display:flex;gap:12px;align-items:center;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.search{flex:1 1 240px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:10px 18px}
+.search input{all:unset;flex:1;font-size:15px;color:#fff}
+.search input::placeholder{color:rgba(255,255,255,.5)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 100%}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid rgba(242,124,224,.5);color:var(--pink2);text-decoration:none;white-space:nowrap}
+.chips a:hover{background:rgba(242,124,224,.18)}
+.empty{display:none;padding:60px 0;text-align:center;color:var(--soft)}
+/* CATEGORIES */
+.cat{padding:70px 0 40px}
+.cat:nth-of-type(even){background:var(--navy2)}
+.cat h2{font-size:clamp(42px,5.5vw,62px)}
+.cat .script{font-size:clamp(32px,4.2vw,46px);display:block;margin-top:4px}
+.cat .n{display:inline-block;margin-top:12px;font-size:14px;color:var(--pink2);font-weight:600}
+.cat ol{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px;margin-top:28px}
+.cat li{counter-increment:s;display:flex;gap:12px;align-items:baseline;padding:12px 16px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:15.5px}
+.cat li::before{content:counter(s,decimal-leading-zero);font-weight:600;color:var(--pink);font-size:13px;flex:none;min-width:22px}
+.cat li[hidden]{display:none}
+mark{background:var(--pink);color:var(--navy2);border-radius:3px;padding:0 2px}
+.cta{text-align:center;background:var(--navy2)}
+.cta h2{font-size:clamp(36px,5vw,56px)}
+.cta p{max-width:620px;margin:18px auto 0;color:var(--soft);font-size:18px}
+footer{padding:28px 0 40px;text-align:center;letter-spacing:.25em;font-family:Georgia,serif;font-size:13px;color:var(--soft);background:var(--navy2)}
+footer a{color:inherit;text-decoration:none}
+footer .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--pink);margin:0 8px;vertical-align:middle}
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero .photo{width:min(300px,80%)}
+  .hero::after{bottom:-60vw;right:-50vw;width:150vw;height:150vw}
+  section,.cat{padding:56px 0 32px}
+  .tag{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Mais de 175 serviços que freelancers oferecem hoje</span>
+      <h1>Lista de Serviços <span class="script">Freelancer</span></h1>
+      <p class="lead">Organizada por nicho de habilidade, pra você enxergar o que as empresas contratam freelancers pra fazer.</p>
+      <a class="btn" href="#intro">Ver a lista ↓</a>
+    </div>
+    <div class="photo"><img src="https://guia-freelancer.vercel.app/capa.jpg" alt="Bruna Alves sorrindo, segurando o notebook"></div>
+  </div>
+  <div class="tag">FREELANCER GLOBAL · 2026</div>
+</header>
+
+<section class="intro" id="intro">
+  <div class="wrap">
+    <div class="ornament" aria-hidden="true"><span class="bar"></span><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#f27ce0"/><path d="M22 6 C24 17 27 20 38 22 C27 24 24 27 22 38 C20 27 17 24 6 22 C17 20 20 17 22 6Z" fill="#29207b"/></svg></div>
+    <h2>Intro</h2>
+    <div class="rule"></div>
+    <p>Nessa lista, você vai encontrar <strong>mais de 175 serviços</strong> que freelancers podem oferecer. A lista vai te ajudar a visualizar, por nicho de habilidade, que tipo de serviço empresas contratam freelancers para fazer.</p>
+    <p>Hoje em dia, saber escolher um set de habilidades é chave pra ser uma colaboradora única e indispensável pras empresas.</p>
+    <p>Prontas? Vamos lá!</p>
+  </div>
+</section>
+
+<div class="toolbar">
+  <div class="wrap">
+    <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f27ce0" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Buscar um serviço (ex: Canva, e-mail, SEO)" aria-label="Buscar serviço"></label>
+    <nav class="chips" id="chips" aria-label="Categorias"></nav>
+  </div>
+</div>
+
+<main id="cats"></main>
+<p class="empty wrap" id="empty">Nenhum serviço encontrado. Tente outra palavra 🤍</p>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Qual desses é a sua cara?</h2>
+    <p>Escolher o set certo de serviços é o primeiro passo do posicionamento. Na Mentoria Carreira Global a gente define isso juntas, até a precificação.</p>
+    <a class="btn" href="https://carreira-global.vercel.app/">Conheça a mentoria →</a>
+  </div>
+</section>
+
+<footer>FREELANCER GLOBAL<span class="dot"></span>2026 · <a href="https://instagram.com/eusou.brunaalves">@EUSOU.BRUNAALVES</a></footer>
+
+<script>
+const CATS=[
+ {t:"Admin",s:"Virtual Assistant Services",id:"admin",i:["Especialista de Carrinho de Compras","Delegar tarefas a outros membros","Gerenciamento de tarefas","Responder e-mails","Gestão de calendário","Planejamento de viagens","Pesquisa de Podcasts de nicho","Pesquisas em geral","Criar relatórios de engajamento de mídia social","Formatação de relatórios","Agendamento de reuniões","Entrada de dados em arquivo Excel","Agendar eventos","Criação de manuais de instruções e FAQs","Pesquisa de competidores","Compilação de informações técnicas","Criar pesquisa de público","Agendar posts para redes sociais","Organizar planilhas","Criar guias de usuário","Distribuir comunicados de imprensa","Filtragem de e-mails e mensagens","Entrevistar potenciais Assistentes Virtuais","Monitorar discussões em fóruns e grupos","Organizar arquivos no Google Drive ou Dropbox","Preparar atas de reunião"]},
+ {t:"Vendas",s:"and Client Support",id:"vendas",i:["Criação de pitches para vender produto/serviço","Especialista de follow-ups","Criar funis de produtos","Criar funis de vendas","Gerar leads","Atendimento ao cliente via e-mail","Atendimento ao cliente via chat","Atendimento ao cliente usando tickets","HelpDesk","Criar guias para clientes","Gestão de relacionamento"]},
+ {t:"Business",s:"and Project Management",id:"business",i:["Gestão de Projetos no Notion/Monday.com/ClickUp","Criação de biblioteca de business / knowledge base","Coleta de depoimentos de clientes","Comunicação com cliente","Gestão de Comunidade / Grupos no FB","Criar e organizar painéis no Pinterest","Criar modelo de newsletter no Mailchimp","Programar newsletters no Mailchimp","Gestão de plataforma de comunicação (Slack/Google Hangouts)","Gestão de registros e e-mail lists","Gestão de equipe","Atualizar plano de negócio","Pesquisa de possíveis parcerias"]},
+ {t:"Legal",s:"Services & Accounting",id:"legal",i:["Gestão do QuickBooks","Faturamento e Cobrança","Criar planilhas","Preparação de imposto de renda","Monitorar problemas legais em seu nicho","Criar contratos","Organizar folhas de pagamento","Contabilidade do negócio"]},
+ {t:"Marketing",s:"and Social Media",id:"marketing",i:["Gestão de Mídias Sociais","Criação e agendamento de posts","Interação com seguidores e criação de estratégias de engajamento","Pesquisa de hashtags e tendências relevantes","SEO técnico (otimização de site para velocidade e acessibilidade)","Análise e monitoramento de tráfego com Google Analytics","Gestão de Afiliados de Marketing","Configuração de Afiliados de Marketing","Estratégia de Marketing para Blogs","Gestão de calendário para mídias sociais","Pesquisa de conteúdo","Pesquisa de hashtags relevantes","Estratégia de e-mail marketing","Criar e programar Facebook Ads","Criar e programar Google Ads","Criar e administrar sorteios","Pesquisa de palavras-chave","Especialista em Twitter","Criação de funis de vendas para produtos digitais","Gestão de lojas online (Shopify, WooCommerce)","Estratégias de retenção de clientes e marketing por e-mail","Pesquisa de palavras-chave e otimização de conteúdo","Serviços de SEO e GEO"]},
+ {t:"Audio",s:"& Video",id:"audio-video",i:["UGC Creator","Edição de vídeos","Edição de áudio para Podcasts","Gestão de conta no YouTube","Criar áudios","Editar arquivos de áudio","Criação de campanhas de vídeo marketing","Produção de vídeos para YouTube, TikTok e Reels do Instagram","Assistente de Webinar","Fazer locuções","Configurar podcast no site ou iTunes","Upload de vídeos","Gestão de podcast","Produção de vídeos de treinamento e conteúdo educacional"]},
+ {t:"Design",s:"Services",id:"design",i:["Design de capas de E-book","Criação de banners e flyers","Criar gráficos para social media","Criação de identidades visuais (logos, cores)","Design de E-books, banners e flyers","Testes de usabilidade para melhorar a experiência do usuário (UX/UI Design)","Criar logos","Criar vídeos gráficos","Criar cursos online","Criar landing pages","Design gráfico","Criação de interfaces intuitivas","Desenvolvimento de protótipos interativos"]},
+ {t:"Copywriting",s:"Services",id:"copywriting",i:["Escrever artigos para blogs","Criação de conteúdo pra mídias sociais","Copywriting","Formatação e revisão de conteúdo","Criar conteúdo de fórum","Escrever artigos de nicho","Revisão de E-book","Formatação de Kindle book","Roteirização e storyboard para vídeos publicitários","Transcrever áudio","Tradução","Descrição de produto para e-commerce","Escrever artigos para LinkedIn","Escrever descrições de vagas de trabalho","Escrever comunicados à imprensa","Criação de títulos para engajamento"]},
+ {t:"Data Analysis",s:"& Consulting",id:"data",i:["Pesquisas internas para descobrir falhas","Planejamento estratégico pro LinkedIn","Planejamento estratégico pro Instagram","Planejamento estratégico pro Pinterest","Planejamento estratégico pro Facebook","Especialista em Mailchimp","Especialista em ActiveCampaign","Recursos Humanos","Uso de ferramentas de análise (Excel, Power BI, Tableau)","Criação de dashboards e relatórios","Consultoria em marketing digital e branding"]},
+ {t:"Website",s:"Management",id:"website",i:["Adicionar links apropriados em Blogs e Newsletters","Criar direcionamento pra produtos","Gestão de website","Gestão de loja online","Especialista de Facebook","Especialista de Pinterest","Encontrar trend products","Encontrar ideias de novos serviços","Gestão de lista no eBay","Gestão de Etsy shop","Gestão de WordPress","Monitorar satisfação de clientes","Organizar hospedagem e domínio","Atualizar site","Processar reembolsos","Atualizar plug-ins","Atualizar FAQs"]},
+ {t:"Technology",s:"& AI",id:"tech",i:["Codificação","Criação de sites de backup","Criação e codificação de Apps","Processamento de linguagem natural (NLP)","Integração de IA em negócios e marketing","Criação de contratos inteligentes","Desenvolvimento de aplicações descentralizadas (DApps)","Gerenciamento de redes blockchain (Ethereum, Hyperledger)","Consultoria em segurança de dados","Testes de penetração (Pentesting)","Implementação de firewalls e proteção contra ataques cibernéticos","Avaliações de segurança de sistemas e redes","Suporte técnico ao consumidor","Testar Software","Testar Games","Programação em Python, JavaScript","Implementação de aprendizado de máquina (Machine Learning)","Criação de apps para Android/iOS (Swift, Java, C#)","Otimização de apps para dispositivos móveis","Implementação de recursos interativos","Criação de sites responsivos","Desenvolvimento de sistemas backend/frontend","Testes e otimização de sites","Gestão de plug-ins e atualizações"]},
+ {t:"Emerging",s:"Jobs",id:"emerging",i:["Criação de aplicativos de realidade aumentada e virtual","Desenvolvimento de experiências imersivas 3D","Aplicações educacionais e de entretenimento em VR/AR"]}
+];
+const star='<div class="ornament" aria-hidden="true"><span class="bar"></span><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#f27ce0"/><path d="M22 6 C24 17 27 20 38 22 C27 24 24 27 22 38 C20 27 17 24 6 22 C17 20 20 17 22 6Z" fill="#29207b"/></svg></div>';
+const main=document.getElementById('cats'),chips=document.getElementById('chips');
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+CATS.forEach(c=>{
+  const sec=document.createElement('section');sec.className='cat';sec.id=c.id;
+  sec.innerHTML=`<div class="wrap">${star}<h2>${esc(c.t)}</h2><span class="script">${esc(c.s)}</span><span class="n">${c.i.length} serviços</span><ol>${c.i.map(x=>`<li data-t="${esc(x)}">${esc(x)}</li>`).join('')}</ol></div>`;
+  main.appendChild(sec);
+  const a=document.createElement('a');a.href='#'+c.id;a.textContent=`${c.t} ${c.s}`.replace(/ and | & /,' & ');chips.appendChild(a);
+});
+document.getElementById('q').addEventListener('input',e=>{
+  const q=norm(e.target.value.trim());let total=0;
+  document.querySelectorAll('.cat').forEach(sec=>{
+    let n=0;
+    sec.querySelectorAll('li').forEach(li=>{
+      const t=li.dataset.t,i=norm(t).indexOf(q),hit=!q||i>-1;
+      li.hidden=!hit;if(hit)n++;
+      li.innerHTML=q&&i>-1?esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length)):esc(t);
+    });
+    sec.hidden=n===0;total+=n;
+    sec.querySelector('.n').textContent=q?`${n} encontrado${n===1?'':'s'}`:`${sec.querySelectorAll('li').length} serviços`;
+  });
+  document.getElementById('empty').style.display=total?'none':'block';
+});
+</script>
+</body>
+</html>
